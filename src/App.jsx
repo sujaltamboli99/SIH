@@ -7,6 +7,9 @@ import RegisterDoctor from '../src/pages/RegisterDoctor';
 import RegisterLab from '../src/pages/RegisterLab';
 import RegisterChemist from '../src/pages/RegisterChemist';
 import PatientDashboard from '../src/pages/PatientDashboard';
+import DoctorDashboard from './pages/DoctorDashboard';
+import LabDashboard from './pages/LabDashboard';
+import PharmacyDashboard from './pages/PharmacyDashboard';
 
 function App() {
  
@@ -28,6 +31,12 @@ function App() {
          <Route path="/register/chemist" element={<RegisterChemist />} />
 
         <Route path="/dashboard/patient" element={<PatientDashboard />} />
+
+        <Route path="/dashboard/doctor" element={<DoctorDashboard />} />
+
+        <Route path="/dashboard/lab" element={<LabDashboard />} />
+
+        <Route path="/dashboard/pharmacy" element={<PharmacyDashboard />} />
     </Routes>
   );
 }
